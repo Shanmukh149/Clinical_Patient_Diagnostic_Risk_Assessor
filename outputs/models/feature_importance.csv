@@ -1,0 +1,16 @@
+Feature,Importance
+numeric__HbA1c_level,0.6359762248566043
+numeric__blood_glucose_level,0.3243739214543603
+numeric__age,0.021970345893054254
+numeric__bmi,0.009536958469309322
+numeric__hypertension,0.004162268458798653
+numeric__heart_disease,0.0027970006762386705
+categorical__smoking_history_No Info,0.0005627850203473933
+categorical__gender_Male,0.000344218614244925
+categorical__smoking_history_former,0.00012335216212465893
+categorical__smoking_history_never,6.612773153553123e-05
+categorical__smoking_history_current,3.9723063085606264e-05
+categorical__smoking_history_ever,3.5628997833069113e-05
+categorical__smoking_history_not current,1.1444602463501946e-05
+categorical__gender_Female,0.0
+categorical__gender_Other,0.0
